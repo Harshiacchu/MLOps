@@ -1,0 +1,5 @@
+path,batch,ms,us_per_window
+model only (pre-transformed tensor),1,0.3197,319.7085
+model only (pre-transformed tensor),1024,6.2141,6.0685
+SavedModel: raw rows -> TFT -> model,1,0.4195,419.5204
+SavedModel: raw rows -> TFT -> model,1024,6.8680,6.7070

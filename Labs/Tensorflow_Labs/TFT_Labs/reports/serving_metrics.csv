@@ -1,0 +1,2 @@
+model,log_target,hist,horizon,n_windows,export_kb,rmse,mae,r2,aqi_acc,heavy_recall
+gru,False,24,6,8559,440.365234,53.082626,34.225959,0.677622,0.500175,0.641652

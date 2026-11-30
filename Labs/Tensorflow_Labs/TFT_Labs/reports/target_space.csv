@@ -1,0 +1,3 @@
+,val_rmse,test_rmse,test_mae,test_aqi_acc,test_heavy_recall
+raw ug/m3 target,59.3516,53.1453,34.4228,0.4971,0.6769
+log1p target,61.2522,56.3601,35.4835,0.4982,0.5453
